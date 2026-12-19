@@ -1,4 +1,5 @@
 # Hi there, I'm Elnara! 🌟
+👉 **[Check out my portfolio](https://elnarakanybek.github.io/)**
 
 # 👩🏻‍💻 About Me
 - ⚡️ Incoming SWE @HydroQuebec
